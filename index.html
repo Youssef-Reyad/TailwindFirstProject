@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Start Framework</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+/>
+
+</head>
+<body class="bg-[#f4f4f4] text-gray-800 font-sans">
+
+  <header class="bg-white fixed top-0 left-0 w-full z-50 shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-[#0aad0a]">Start Framework</h1>
+      <nav class="space-x-4 font-medium">
+        <a href="#home" class="hover:text-[#0aad0a] transition">Home</a>
+        <a href="#portfolio" class="hover:text-[#0aad0a] transition">Portfolio</a>
+        <a href="#about" class="hover:text-[#0aad0a] transition">About</a>
+        <a href="#contact" class="hover:text-[#0aad0a] transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+<section id="home" class="min-h-screen bg-[#1abc9c] text-white flex items-center justify-center text-center px-4">
+  <div>
+    <img src="Public/images/avatar.jpg" alt="Avatar" class="mx-auto w-48 h-48 rounded-full mb-6 border-4 border-white shadow-lg" />
+
+    <h2 class="text-5xl font-bold uppercase mb-4">Start Framework</h2>
+    
+    <div class="w-24 h-1 bg-white mx-auto mb-4"></div>
+
+    <p class="text-lg font-light tracking-wide">Graphic Artist - Web Designer - Illustrator</p>
+  </div>
+</section>
+
+
+  <section id="portfolio" class="py-20 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center text-[#0aad0a] mb-10">Portfolio</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition">
+          <img src="Public/images/1.png" class="w-full" alt="Project" />
+          
+        </div>
+        <div class="bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition">
+          <img src="Public/images/2.png" class="w-full" alt="Project" />
+         
+        </div>
+        <div class="bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition">
+          <img src="Public/images/3.png" class="w-full" alt="Project" />
+          
+        </div>
+        <div class="bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition">
+          <img src="Public/images/4.png" class="w-full" alt="Project" />
+          
+        </div>
+        <div class="bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition">
+          <img src="Public/images/5.png" class="w-full" alt="Project" />
+          
+        </div>
+        <div class="bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition">
+          <img src="Public/images/6.png" class="w-full" alt="Project" />
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold text-[#0aad0a] mb-4">About</h2>
+      <p class="text-gray-700 text-lg leading-relaxed">
+        Start Framework is a simple layout built using HTML and Tailwind CSS. It helps students learn frontend structure, grid systems, responsive design, and modern UI elements without JavaScript frameworks.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 bg-gray-50">
+    <div class="max-w-md mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold text-[#0aad0a] mb-6">Contact</h2>
+      <form class="space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:ring-2 focus:ring-[#0aad0a]" />
+        <input type="number" placeholder="Your Age" class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:ring-2 focus:ring-[#0aad0a]" />
+        <input type="email" placeholder="Your Email" class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:ring-2 focus:ring-[#0aad0a]" />
+        <input type="password" placeholder="Your password" class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:ring-2 focus:ring-[#0aad0a]" />
+        <textarea placeholder="Your Message" rows="4" class="w-full border border-gray-300 p-3 rounded focus:outline-none focus:ring-2 focus:ring-[#0aad0a]"></textarea>
+        <button class="bg-[#0aad0a] text-white px-6 py-3 rounded hover:bg-green-700 transition">Send</button>
+      </form>
+    </div>
+  </section>
+
+ 
+
+
+<footer class="bg-[#2c3e50] text-white pt-16 pb-8">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+    
+    <div>
+      <h3 class="text-xl font-bold mb-4 uppercase">Location</h3>
+      <p>2215 John Daniel Drive<br>Clark, MO 65243</p>
+    </div>
+
+    <div>
+      <h3 class="text-xl font-bold mb-4 uppercase">Around The Web</h3>
+      <div class="flex justify-center md:justify-start gap-4">
+        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-white hover:bg-white hover:text-[#2c3e50] transition">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-white hover:bg-white hover:text-[#2c3e50] transition">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-white hover:bg-white hover:text-[#2c3e50] transition">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full border border-white hover:bg-white hover:text-[#2c3e50] transition">
+          <i class="fab fa-dribbble"></i>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="text-xl font-bold mb-4 uppercase">About Freelancer</h3>
+      <p>
+        Freelance is a free-to-use, licensed Bootstrap theme created by Route.
+      </p>
+    </div>
+  </div>
+
+  <div class="text-center mt-10 text-sm text-gray-300">
+    <p>© 2025 Start Framework. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+</body>
+</html>
